@@ -1,0 +1,6 @@
+{
+  "name": "SIKAP",
+  "description": "Sistem Informasi Karakter Poin dengan integrasi Google Sheets, manajemen siswa, pencatatan poin otomatis, katalog hadiah, ekspor PDF/Excel, dan portal multi-peran.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
